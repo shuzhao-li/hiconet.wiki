@@ -15,3 +15,8 @@ Building Docker container (Steve).
 Application to ImmPort datasets.
 
 Add time_difference feature (SL)
+
+## Note
+To change number of permutation for now -
+in hiconet.input_functions:
+NUM_PERMUTATION = 200
