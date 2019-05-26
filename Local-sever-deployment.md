@@ -57,3 +57,12 @@ April 11, 2019 - 16:03:06
 Django version 2.1.7, using settings 'cruncher.settings' 
 Starting development server at http://127.0.0.1:8000/ 
 Quit the server with CONTROL-C.
+
+-------------------------------------------------
+Setting up HiCoNet Server on VM by Steve P. -
+https://github.com/steviep42/immport/wiki/Setting-Up-Cruncher-on-AWS
+
+
+
+
+
