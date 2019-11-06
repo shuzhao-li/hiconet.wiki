@@ -25,3 +25,22 @@ backend: TkAgg
 ### running into Tkinter problem
 
 ModuleNotFoundError: No module named '_tkinter'
+
+
+
+***
+
+Halted for now on the Tk issue. 
+
+Use Docker for now.
+
+``docker pull continuumio/anaconda3``
+ 
+``docker run -i -t -v /Users/shuzhao/w/ImmPort:/home continuumio/anaconda3``
+
+https://hub.docker.com/r/continuumio/anaconda3
+
+https://github.com/wsargent/docker-cheat-sheet
+
+
+
